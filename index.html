@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Что нельзя отправлять Почтой России: актуальные ограничения</title>
+    <meta name="description" content="Актуальный список того, что нельзя отправлять Почтой России. Опасные вещества, оружие, валюта, скоропортящиеся продукты. Правила внутри страны и за границу.">
+    <style>
+    /* ===== БАЗОВЫЕ СТИЛИ ===== */
+    body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background-color: #f8fafc;
+        color: #1e293b;
+        line-height: 1.6;
+        padding: 40px 20px;
+        margin: 0;
+    }
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #ffffff;
+        padding: 50px;
+        border-radius: 24px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.02);
+    }
+    
+    /* Hero-секция */
+    .hero-section {
+        background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+        border-radius: 24px;
+        padding: 60px 40px;
+        margin-bottom: 40px;
+        text-align: center;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        color: white;
+    }
+    .hero-section h1 {
+        color: #ffffff !important;
+        font-size: 2.8rem;
+        margin: 0;
+        border: none !important;
+    }
+    .hero-subtitle {
+        color: #94a3b8;
+        font-size: 1.1rem;
+        margin-top: 15px;
+    }
+    
+    /* Вводный экспертный блок */
+    .intro-expert-block {
+        background-color: #f8fafc;
+        border-left: 4px solid #3b82f6;
+        padding: 35px;
+        margin: 40px 0;
+        border-radius: 0 20px 20px 0;
+        position: relative;
+    }
+    .intro-expert-block::before {
+        content: "📮";
+        position: absolute;
+        top: -15px;
+        left: -15px;
+        background: white;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        font-size: 1.2rem;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .intro-expert-block p {
+        font-size: 1.15rem;
+        color: #334155;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+    .intro-expert-block p:last-child {
+        margin-bottom: 0;
+        font-weight: 600;
+        color: #1e293b;
+    }
+    
+    /* Разделители категорий */
+    .category-divider {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin: 60px 0 30px;
+        padding: 15px 25px;
+        background: #f1f5f9;
+        border-radius: 12px;
+        border-left: 5px solid #3b82f6;
+    }
+    .category-divider h2 {
+        margin: 0;
+        font-size: 1.6rem;
+        color: #1e293b;
+        border: none !important;
+    }
+    
+    /* Карточки контента */
+    .content-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 18px;
+        padding: 30px;
+        margin-bottom: 25px;
+        transition: all 0.3s ease;
+    }
+    .content-card:hover {
+        border-color: #3b82f6;
+        box-shadow: 0 10px 25px rgba(59, 130, 246, 0.08);
+    }
+    .content-card h2 {
+        color: #1e293b;
+        font-size: 1.4rem;
+        margin-top: 0;
+        margin-bottom: 15px;
+    }
+    .content-card p {
+        color: #475569;
+        font-size: 1.05rem;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+    .content-card p:last-child {
+        margin-bottom: 0;
+    }
+    .content-card a {
+        color: #3b82f6;
+        text-decoration: none;
+        font-weight: 600;
+    }
+    
+    /* Блок с критериями (карточки с иконками) */
+    .criteria-card {
+        background-color: #ffffff;
+        border-radius: 20px;
+        padding: 30px;
+        margin-bottom: 25px;
+        border: 1px solid #e2e8f0;
+        display: flex;
+        gap: 25px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+    .criteria-card:hover {
+        transform: scale(1.01);
+        box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+    }
+    .criteria-card::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 6px;
+    }
+    .card-blue::before { background: #3b82f6; }
+    .card-red::before { background: #ef4444; }
+    .card-green::before { background: #10b981; }
+    .card-orange::before { background: #f59e0b; }
+    .card-purple::before { background: #8b5cf6; }
+    
+    .card-icon {
+        font-size: 2.5rem;
+        min-width: 60px;
+        height: 60px;
+        background: #f1f5f9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 15px;
+    }
+    .card-content h2 {
+        margin: 0 0 12px 0;
+        font-size: 1.4rem;
+        color: #0f172a;
+    }
+    .card-content p {
+        margin: 0 0 15px 0;
+        color: #475569;
+        font-size: 1.05rem;
+    }
+    .card-content p:last-child { margin-bottom: 0; }
+    
+    /* Адаптив */
+    @media (max-width: 768px) {
+        body { padding: 16px 12px; }
+        .container { padding: 20px 16px; border-radius: 20px; }
+        .hero-section { padding: 32px 20px; margin-bottom: 28px; }
+        .hero-section h1 { font-size: 1.9rem; line-height: 1.3; }
+        .hero-subtitle { font-size: 1rem; }
+        .intro-expert-block { padding: 24px 18px; margin: 28px 0; }
+        .intro-expert-block p { font-size: 1rem; }
+        .content-card { padding: 20px 18px; margin-bottom: 20px; }
+        .content-card h2 { font-size: 1.3rem; }
+        .category-divider { margin: 40px 0 20px; padding: 12px 18px; }
+        .category-divider h2 { font-size: 1.3rem; }
+        .criteria-card { flex-direction: column; gap: 12px; padding: 22px 18px; }
+        .card-icon { min-width: 48px; width: 48px; height: 48px; font-size: 1.8rem; }
+        .card-content h2 { font-size: 1.25rem; }
+        .card-content p { font-size: 0.95rem; }
+        .site-footer { padding: 32px 20px 24px; margin-top: 40px; font-size: 0.85rem; }
+        .footer-content { flex-direction: column; gap: 20px; text-align: center; }
+        .footer-copyright { text-align: center; }
+    }
+    
+    /* Подвал */
+    .site-footer {
+        background: #f1f5f9;
+        border-radius: 20px;
+        margin-top: 60px;
+        padding: 40px 40px 30px;
+        border-top: 1px solid #e2e8f0;
+    }
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+    .footer-logo {
+        font-weight: 700;
+        font-size: 1.2rem;
+        color: #0f172a;
+        letter-spacing: -0.2px;
+    }
+    .footer-links {
+        display: flex;
+        gap: 28px;
+        flex-wrap: wrap;
+    }
+    .footer-links a {
+        color: #3b82f6;
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: opacity 0.2s;
+    }
+    .footer-links a:hover {
+        text-decoration: underline;
+        opacity: 0.8;
+    }
+    .footer-copyright {
+        font-size: 0.8rem;
+        color: #5b6e8c;
+        text-align: left;
+        border-top: 1px solid #e2e8f0;
+        padding-top: 20px;
+        margin-top: 8px;
+    }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <!-- Hero-секция -->
+    <div class="hero-section">
+        <h1>Что нельзя отправлять Почтой России:<br>актуальные ограничения</h1>
+        <p class="hero-subtitle">Взрывчатка, оружие, валюта, скоропортящиеся продукты — полный список запретов</p>
+    </div>
+
+    <!-- Изображение -->
+    <div style="text-align: center; margin-bottom: 30px;">
+    <!-- Вводный блок -->
+    <div class="intro-expert-block">
+        <p>Список того, что нельзя отправлять Почтой России, включает взрывчатые вещества, оружие, скоропортящиеся продукты и иностранную валюту. Эти требования продиктованы статьей 22 Федерального закона «О почтовой связи» и направлены на обеспечение безопасности сотрудников и сохранности других грузов. Нарушение правил приводит к изъятию вложений на этапе сортировки или наложению административных штрафов.</p>
+        <p>Перечень ограничений зависит от того, перемещается ли груз внутри страны или пересекает границу. Однако существует базовый список предметов, которые служба безопасности не допустит к перевозке в любом случае.</p>
+    </div>
+
+    <!-- Раздел: Основные категории запрещённых товаров -->
+    <div class="category-divider">
+        <span>🚫</span>
+        <h2>Основные категории запрещенных товаров</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Опасные вещества и предметы</h2>
+        <p>Первоочередной запрет касается любых материалов, способных вызвать пожар или взрыв. В посылку запрещено помещать: порох, патроны и любые виды пиротехники; сжатые и сжиженные газы; легковоспламеняющиеся жидкости, включая бензин, некоторые виды лаков и растворителей; едкие и коррозионные вещества, такие как кислоты и ртуть. Службы авиационной безопасности проверяют грузы с помощью рентгеновских установок. Даже бытовые предметы под давлением, например, аэрозольные дезодоранты, часто признаются опасными и возвращаются отправителю.</p>
+    </div>
+
+    <!-- Раздел: Оружие и средства самообороны -->
+    <div class="category-divider">
+        <span>🔫</span>
+        <h2>Оружие и средства самообороны</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Что нельзя отправлять охотникам и коллекционерам</h2>
+        <p>Почта России что нельзя отправлять — этот вопрос часто возникает у коллекционеров и охотников. К пересылке запрещено любое огнестрельное, сигнальное, пневматическое и газовое оружие. Ограничение распространяется также на электрошокеры, искровые разрядники и основные части огнестрельного оружия. Исключение составляют только сертифицированные изделия хозяйственно-бытового назначения, на которые отправитель предоставляет подтверждающие документы.</p>
+    </div>
+
+    <!-- Раздел: Денежные знаки и ценности -->
+    <div class="category-divider">
+        <span>💰</span>
+        <h2>Денежные знаки и ценности</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Рубли, валюта, чеки, облигации</h2>
+        <p>Внутри страны запрещено пересылать российские рубли и иностранную валюту. Правило касается также облигаций, чеков и других ценных бумаг на предъявителя. Для перевода денег существуют специализированные услуги почтовых переводов с высоким уровнем защиты.</p>
+    </div>
+
+    <!-- Раздел: Специфические ограничения по России -->
+    <div class="category-divider">
+        <span>🇷🇺</span>
+        <h2>Специфические ограничения при пересылке по России</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Животные, растения, продукты и литиевые батареи</h2>
+        <p>При отправке внутри страны действуют технические регламенты, учитывающие способ транспортировки. Важно понимать, что запрещено отправлять Почтой России из-за особенностей климата и сроков доставки. К таким категориям относятся животные, растения и скоропортящиеся продукты питания. Биологические объекты могут погибнуть или испортить соседние отправления из-за запаха и протечек. Если товар требует специального температурного режима, стандартная почтовая доставка для него не подходит.</p>
+        <p>Особое внимание уделяется литиевым батареям. Встроенные в электронику аккумуляторы обычно принимают к перевозке. Но отдельно лежащие литиевые батареи большой емкости могут быть изъяты, так как они склонны к самовозгоранию при повреждении оболочки.</p>
+    </div>
+
+    <!-- Раздел: Что нельзя отправлять за границу -->
+    <div class="category-divider">
+        <span>🌍</span>
+        <h2>Что нельзя отправлять Почтой России за границу</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Культурные ценности, антиквариат, ювелирные изделия</h2>
+        <p>Международные отправления проходят через таможенный контроль, где список запретов значительно расширяется. К общим правилам добавляются нормы страны назначения и требования Таможенного союза. Предметы, возраст которых превышает установленные законом лимиты (обычно 50 или 100 лет), требуют экспертизы Министерства культуры. Без специального разрешения нельзя вывозить старинные иконы, монеты, картины и книги. Даже если вещь не представляет высокой рыночной стоимости, отсутствие справки приведет к ее конфискации.</p>
+        <p>Пересылка необработанных драгоценных камней и лома благородных металлов частными лицами за границу запрещена. Готовые ювелирные украшения отправлять можно, но с обязательным страхованием и соблюдением таможенных лимитов страны-получателя. В противном случае таможня может расценить груз как коммерческую партию.</p>
+    </div>
+
+    <!-- Раздел: Растения и биологические образцы -->
+    <div class="category-divider">
+        <span>🌱</span>
+        <h2>Растения и биологические образцы</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Семена, саженцы, почва, кровь и ткани</h2>
+        <p>Семена, саженцы и образцы почвы не допускаются к международной пересылке из-за риска распространения вредителей. Аналогичные правила действуют для биологических материалов, включая образцы крови или тканей. Такие вложения требуют оформления ветеринарных и фитосанитарных сертификатов, которые сложно получить частному лицу.</p>
+    </div>
+
+    <!-- Раздел: Как избежать ошибок -->
+    <div class="category-divider">
+        <span>✅</span>
+        <h2>Как избежать ошибок при оформлении посылки</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Конкретность, вес, хрупкость</h2>
+        <p>Для успешной доставки важно не только знать, что нельзя отправлять Почтой России, но и правильно описывать содержимое. Таможенные инспекторы и сотрудники службы безопасности ориентируются на декларации и результаты сканирования. Будьте конкретны. Вместо слова «запчасти» напишите «пластиковые детали интерьера авто». Проверяйте вес и габариты. Превышение лимитов также является причиной отказа в приеме груза. Учитывайте хрупкость. Даже разрешенные вещи могут быть повреждены, если они не зафиксированы внутри коробки.</p>
+        <p>Перед отправкой рекомендуется изучить актуальные ограничения Почты России, так как список может дополняться новыми позициями в зависимости от постановлений правительства. Это особенно касается электроники и специфических химических соединений.</p>
+    </div>
+
+    <!-- Раздел: Алгоритм проверки -->
+    <div class="category-divider">
+        <span>📋</span>
+        <h2>Алгоритм проверки вложений перед визитом в отделение</h2>
+    </div>
+
+    <div class="content-card">
+        <h2>Пошаговая инструкция</h2>
+        <p>Чтобы избежать возврата или изъятия, следуйте простому алгоритму подготовки. Сначала сверьте каждую позицию со списком того, что признается опасным грузом. Если в посылке есть техника, убедитесь, что она выключена и защищена от случайного включения. Для международных отправлений проверьте сайт таможни страны получения. В некоторых государствах существуют уникальные запреты, например, на ввоз определенных видов косметики или печатной продукции. Использование сервиса надежной доставки попутчиками Trely позволяет автоматизировать часть процессов и получить рекомендации по оформлению запрещенных товаров для пересылки, если их транспортировка требует особых условий. Зарегистрируйтесь прямо сейчас на сайте Trely, оформите заявку и оцените качество доставки проверенных исполнителей. Не стоит ждать и переплачивать!</p>
+        <p>Ответственность за содержимое всегда несет отправитель. В случае обнаружения запрещенных предметов почтовый оператор вправе задержать посылку до прибытия правоохранительных органов. Поэтому внимательное отношение к правилам экономит время и гарантирует безопасность логистической системы.</p>
+    </div>
+
+    <!-- Блок: Ключевые критерии -->
+    <div style="margin-top: 50px;">
+        <div class="category-divider" style="margin-bottom: 30px;">
+            <span>📌</span>
+            <h2>Памятка: что категорически нельзя отправлять Почтой России</h2>
+        </div>
+
+        <div class="criteria-card card-blue">
+            <div class="card-icon">💣</div>
+            <div class="card-content">
+                <h2>Взрывчатые вещества и пиротехника</h2>
+                <p>Порох, патроны, петарды, фейерверки, любые виды пиротехники. Службы авиационной безопасности проверяют грузы с помощью рентгеновских установок. При обнаружении посылку возвращают отправителю без возмещения стоимости доставки.</p>
+            </div>
+        </div>
+
+        <div class="criteria-card card-red">
+            <div class="card-icon">🔫</div>
+            <div class="card-content">
+                <h2>Оружие и средства самообороны</h2>
+                <p>Огнестрельное, сигнальное, пневматическое, газовое оружие, электрошокеры, основные части оружия. Исключение — только сертифицированные изделия хозяйственно-бытового назначения с подтверждающими документами.</p>
+            </div>
+        </div>
+
+        <div class="criteria-card card-green">
+            <div class="card-icon">💰</div>
+            <div class="card-content">
+                <h2>Деньги и ценные бумаги</h2>
+                <p>Российские рубли, иностранная валюта, облигации, чеки, ценные бумаги на предъявителя. Для перевода денег существуют специализированные услуги почтовых переводов с высоким уровнем защиты.</p>
+            </div>
+        </div>
+
+        <div class="criteria-card card-orange">
+            <div class="card-icon">🏺</div>
+            <div class="card-content">
+                <h2>Культурные ценности и антиквариат</h2>
+                <p>Предметы старше 50–100 лет (иконы, монеты, картины, книги) требуют экспертизы Министерства культуры. Без разрешения — конфискация на границе. Даже семейные реликвии не исключение.</p>
+            </div>
+        </div>
+
+        <div class="criteria-card card-purple">
+            <div class="card-icon">🔋</div>
+            <div class="card-content">
+                <h2>Отдельно лежащие литиевые батареи</h2>
+                <p>Power Bank, аккумуляторы большой ёмкости склонны к самовозгоранию. Встроенные в технику батареи обычно принимают. Перед отправкой техники проверьте актуальные ограничения Почты России.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подвал -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">Почта России | Гайд 2026</div>
+            <div class="footer-links">
+                <a href="#">Запрещённые предметы</a>
+                <a href="#">Правила пересылки</a>
+                <a href="#">Советы</a>
+                <a href="#">Контакты</a>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            © 2026 Что нельзя отправлять Почтой России. Актуальные ограничения и полный список запрещённых предметов.
+        </div>
+    </footer>
+
+</div>
+</body>
+</html>
